@@ -1,4 +1,4 @@
-## LeetCode API
+## LeetCode API (by Abdul Aleem A)
 
 A simple Express.js API to fetch and serve LeetCode profile data using their GraphQL endpoint.
 
